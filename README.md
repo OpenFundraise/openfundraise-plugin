@@ -2,12 +2,14 @@
 
 OpenFundraise is a fundraising platform for nonprofits. This plugin connects Claude, Claude Code, ChatGPT and Codex to your OpenFundraise organization so you can ask about fundraising totals and trends, campaigns and goals, individual donations and supporters, events and ticket sales, recurring giving, donor traffic sources, checkout conversion, A/B experiments, peer-to-peer pages and payouts.
 
-You sign in with your OpenFundraise account. The assistant sees only the organizations you belong to, limited to what your role can already see in the OpenFundraise dashboard. With your approval it can resend a donation receipt to the donor's email on file or add a staff note to a supporter. It cannot move money, refund gifts or message donors.
+You sign in with your OpenFundraise account. The assistant sees only the organizations you belong to, limited to what your role can already see in the OpenFundraise dashboard, and can check all of them at once. With your approval it can resend a donation receipt to the donor's email on file or add a staff note to a supporter. In the ChatGPT, Codex and Claude directory apps it cannot refund gifts, change recurring plans, edit checkout settings or message donors. In Claude Code you can grant a separate Manage permission for refunds and checkout changes, each previewed and approved one at a time.
 
 ## What's in the plugin
 
 - A remote MCP server at `https://openfundraise.org/mcp/dashboard`. It uses OAuth sign-in with your OpenFundraise account; no API keys are stored in the plugin.
 - A skill that explains which tool answers which question and how OpenFundraise reports amounts.
+
+The skill, the plugin manifests and `LISTING.md` are generated from the server's public tool catalog at `https://openfundraise.org/mcp/dashboard/catalog` by `node scripts/build-from-catalog.mjs`. Edit `scripts/SKILL.template.md`, not the skill. A daily check fails when the server's tools change and the plugin has not been regenerated.
 
 ## Install
 

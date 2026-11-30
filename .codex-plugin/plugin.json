@@ -1,7 +1,7 @@
 {
   "name": "openfundraise",
-  "version": "1.0.1",
-  "description": "Ask about your nonprofit's fundraising in OpenFundraise: totals, campaigns, donations, supporters, events and tickets, recurring giving, attribution and payouts, limited to your role.",
+  "version": "1.1.0",
+  "description": "Ask about your nonprofit's fundraising in OpenFundraise: totals and trends, donors and gifts, recurring giving, events and tickets, email and text results, and where donors come from, limited to your role.",
   "author": {
     "name": "OpenFundraise",
     "email": "support@openfundraise.org",
@@ -23,7 +23,7 @@
   "interface": {
     "displayName": "OpenFundraise",
     "shortDescription": "Your fundraising, in one place",
-    "longDescription": "Answer questions about your nonprofit's fundraising with live OpenFundraise data: totals and trends, campaigns and goals, individual donations and supporters, events and ticket sales, recurring giving, donor traffic sources, checkout conversion, A/B experiments, peer-to-peer pages and payouts. You sign in with your OpenFundraise account and see only the organizations you belong to, limited to what your role can already see in the dashboard. With your approval it can also resend a donation receipt to the donor's email on file or add a staff note to a supporter. It cannot move money, refund gifts or message donors.",
+    "longDescription": "Answer questions about your nonprofit's fundraising with live OpenFundraise data: totals and trends, campaigns and goals, individual donations and supporters, how first-time donors give next, recurring giving and pledges, events and ticket sales, email and text campaign results, donor traffic sources and ads, checkout conversion and A/B tests, payouts and disputes, water well and other programs, and kiosk and reader health. You sign in with your OpenFundraise account and see only the organizations you belong to, limited to what your role can already see in the dashboard. If you belong to several organizations it can check them all at once. With your approval it can also resend a donation receipt to the donor's email on file or add a staff note to a supporter. In this app it cannot refund gifts, change recurring plans, edit checkout settings or message donors.",
     "developerName": "OpenFundraise",
     "category": "Productivity",
     "capabilities": [
