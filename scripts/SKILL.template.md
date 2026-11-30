@@ -3,7 +3,7 @@ name: openfundraise
 description: Answer questions about a nonprofit's fundraising with the OpenFundraise tools - totals and trends, gifts and donors, where donors come from and how they give next, checkout, recurring giving and pledges, payouts, events and tickets, email and text results, programs and operations. Use when the user asks about their OpenFundraise organization's donors, gifts, campaigns or events.
 ---
 
-<!-- Generated from scripts/SKILL.template.md and the OpenFundraise MCP catalog {{VERSION}} by scripts/build-from-catalog.mjs. Edit the template. -->
+<!-- Generated from scripts/SKILL.template.md and the OpenFundraise MCP catalog {{VERSION}} by the Catalog workflow. Edit the template. -->
 
 # Working with OpenFundraise
 
