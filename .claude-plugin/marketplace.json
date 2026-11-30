@@ -9,7 +9,7 @@
     {
       "name": "openfundraise",
       "source": "./",
-      "description": "Ask about your nonprofit's fundraising in OpenFundraise: totals, campaigns, donations, supporters, events and tickets, recurring giving, attribution and payouts, limited to your role."
+      "description": "Ask about your nonprofit's fundraising in OpenFundraise: totals and trends, donors and gifts, recurring giving, events and tickets, email and text results, and where donors come from, limited to your role."
     }
   ]
 }

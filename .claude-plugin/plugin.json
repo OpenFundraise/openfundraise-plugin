@@ -1,8 +1,8 @@
 {
   "name": "openfundraise",
   "displayName": "OpenFundraise",
-  "version": "1.0.1",
-  "description": "Ask about your nonprofit's fundraising in OpenFundraise: totals, campaigns, donations, supporters, events and tickets, recurring giving, attribution and payouts, limited to your role.",
+  "version": "1.1.0",
+  "description": "Ask about your nonprofit's fundraising in OpenFundraise: totals and trends, donors and gifts, recurring giving, events and tickets, email and text results, and where donors come from, limited to your role.",
   "author": {
     "name": "OpenFundraise",
     "email": "support@openfundraise.org",
