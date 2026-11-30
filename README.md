@@ -9,7 +9,7 @@ You sign in with your OpenFundraise account. The assistant sees only the organiz
 - A remote MCP server at `https://openfundraise.org/mcp/dashboard`. It uses OAuth sign-in with your OpenFundraise account; no API keys are stored in the plugin.
 - A skill that explains which tool answers which question and how OpenFundraise reports amounts.
 
-The skill, the plugin manifests and `LISTING.md` are generated from the server's public tool catalog at `https://openfundraise.org/mcp/dashboard/catalog` by `node scripts/build-from-catalog.mjs`. Edit `scripts/SKILL.template.md`, not the skill. A daily check fails when the server's tools change and the plugin has not been regenerated.
+The skill, the plugin manifests and `LISTING.md` are generated from the server's public tool catalog at `https://openfundraise.org/mcp/dashboard/catalog` by the Catalog GitHub workflow (`.github/workflows/catalog.yml`). Edit `scripts/SKILL.template.md`, not the skill, then run the workflow with regenerate to open a pull request. A daily check fails when the server's tools change and the plugin has not been regenerated.
 
 ## Install
 
