@@ -80,10 +80,10 @@
               "expected_behavior": "List upcoming events with date, tickets sold and remaining by ticket type, and amount raised against the goal."
             },
             {
-              "description": "Email results",
-              "prompt": "How did our most recent email campaign do?",
-              "tools_triggered": "list_email_campaigns, get_email_campaign_report",
-              "expected_behavior": "Name the most recent sent email, when it went out, recipients, delivered, opened and clicked, and gifts attributed to it."
+              "description": "Where donors come from",
+              "prompt": "Where did our online donors come from over the last 60 days?",
+              "tools_triggered": "get_traffic_attribution",
+              "expected_behavior": "Report online revenue by marketing channel and by UTM source and medium for the last 60 days, in USD, noting that kiosk and terminal gifts have no traffic source."
             },
             {
               "description": "Recurring giving health",
