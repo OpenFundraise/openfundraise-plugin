@@ -30,7 +30,9 @@ Install OpenFundraise from the Claude directory or the ChatGPT plugin directory,
 
 The plugin talks only to `openfundraise.org`. Each tool call sends the tool's arguments to OpenFundraise, which checks your role and returns the requested data.
 
-OpenFundraise records usage analytics for each call in PostHog: your OpenFundraise user ID, name and email, the organization, the tool name, how long it took, whether it failed, the assistant app, and the model and short reason the assistant reports. Emails and phone numbers are removed from that reason. Tool arguments and results, which contain donor data, are not sent to PostHog. Write actions are also recorded in your organization's audit log. See the [OpenFundraise privacy policy](https://openfundraise.org/privacy).
+OpenFundraise records usage analytics for each call in PostHog: your OpenFundraise user ID, name and email, the organization, the tool name, how long it took, whether it failed, and the assistant app. Tool arguments and results, which contain donor data, are not sent to PostHog. Write actions are also recorded in your organization's audit log. See the [OpenFundraise privacy policy](https://openfundraise.org/privacy).
+
+Sharing the assistant's model and a short reason for each call is off by default. An owner or admin can turn it on under Settings > Analytics tools > Share AI usage details with OpenFundraise. Until then the tools do not ask Claude for either one. When it is on, emails and phone numbers are removed from the reason before it is stored.
 
 To disconnect, remove the connection in your assistant's settings.
 
