@@ -11,7 +11,7 @@ The OpenFundraise tools read live data for the organizations the signed-in perso
 
 ## Pick the organization
 
-Pass `organization` as the slug or the name from `list_organizations`; "icr" or "BASMAH" work when they match one organization. For a check-in across everything the user belongs to, pass `organization: "all"` (or leave it out) on `get_fundraising_overview`, `get_live_activity`, `get_recurring_analytics`, `list_campaigns`, `list_events` and `get_operational_health`; the result has one entry per organization and, where it adds up, a combined total.
+Pass `organization` as the slug or the name from `list_organizations`; a short part of a name works when it matches only one organization. For a check-in across everything the user belongs to, pass `organization: "all"` (or leave it out) on `get_fundraising_overview`, `get_live_activity`, `get_recurring_analytics`, `list_campaigns`, `list_events` and `get_operational_health`; the result has one entry per organization and, where it adds up, a combined total.
 
 ## Dates and time zones
 
